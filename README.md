@@ -1,5 +1,5 @@
 <a href="https://www.andresio.com">
-  <img alt="Andres Carreon. I break software on purpose. Senior SDET and AI automation engineer: 9+ years testing iOS, Android, desktop and web apps. A real jevvium run: a login test explored on an iOS simulator, passed in 5.2 seconds and replayed with plain Appium." src="https://raw.githubusercontent.com/AndresCarreonDiaz/AndresCarreonDiaz/main/assets/banner.svg" width="100%">
+  <img alt="Andres Carreon. I break software on purpose. Senior SDET and AI automation engineer: 10 years testing iOS, Android, desktop and web apps. A real jevvium run: a login test explored on an iOS simulator, passed in 5.2 seconds and replayed with plain Appium." src="https://raw.githubusercontent.com/AndresCarreonDiaz/AndresCarreonDiaz/main/assets/banner.svg" width="100%">
 </a>
 
 ### Experience
