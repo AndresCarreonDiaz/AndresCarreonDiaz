@@ -46,7 +46,7 @@
 - **Merged:** the repair of [two release checks](https://github.com/NousResearch/hermes-agent/pull/181630) that blocked a release, with me as co-author.
 - **Continued by a maintainer,** with my commits in their pull request: the [deleted work folder](https://github.com/NousResearch/hermes-agent/pull/181783) and the [restore over the wrong agent](https://github.com/NousResearch/hermes-agent/pull/181785), both P1 (high priority), a [damaged chat database](https://github.com/NousResearch/hermes-agent/pull/181791) that can stop the app without saying why, a [Local backup model](https://github.com/NousResearch/hermes-agent/pull/181793) that may never take over, and [lost unsent text](https://github.com/NousResearch/hermes-agent/pull/180405).
 - **Waiting for review:** a [right sidebar](https://github.com/NousResearch/hermes-agent/pull/181263) that closes when you come back to a chat, and [`/new` in a second tab](https://github.com/NousResearch/hermes-agent/pull/179403) that replaces the first chat.
-- **[Hermes watch](https://github.com/AndresCarreonDiaz/hermes-watch),** my own project: it turns merged changes into Playwright tests for the Hermes Desktop app. When one breaks, it looks for the change that did it.
+- **[Hermes QA](https://github.com/AndresCarreonDiaz/hermes-qa),** my own project: it turns merged changes into Playwright tests for the Hermes Desktop app. When one breaks, it looks for the change that did it.
 
 ### jevvium
 
