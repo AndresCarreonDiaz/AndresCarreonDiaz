@@ -36,6 +36,18 @@
 
 </details>
 
+### Contributing to Hermes Agent
+
+<a href="https://www.andresio.com/contributions#work-folder-deleted"><img alt="P1 bug in Hermes Agent: the clean-up can delete a git worktree you worked in today, with its .env and local database. Opens the video, 14 seconds." src="https://raw.githubusercontent.com/AndresCarreonDiaz/AndresCarreonDiaz/main/assets/bug-work-folder-deleted.svg" width="49%"></a>
+<a href="https://www.andresio.com/contributions#restore-wrong-agent"><img alt="P1 bug in Hermes Agent: restoring a full backup can write the default agent over the one you are using. Opens the video, 16 seconds." src="https://raw.githubusercontent.com/AndresCarreonDiaz/AndresCarreonDiaz/main/assets/bug-restore-wrong-agent.svg" width="49%"></a>
+
+[Hermes Agent](https://github.com/NousResearch/hermes-agent) is the open-source AI agent by Nous Research, and I use it too. Each bug is reproduced step by step before it is reported, and each fix comes with a test. [All of them, with videos](https://www.andresio.com/contributions).
+
+- **Merged:** the repair of [two release checks](https://github.com/NousResearch/hermes-agent/pull/181630) that blocked a release, with me as co-author.
+- **Continued by a maintainer,** with my commits in their pull request: the [deleted work folder](https://github.com/NousResearch/hermes-agent/pull/181783) and the [restore over the wrong agent](https://github.com/NousResearch/hermes-agent/pull/181785), both P1 (high priority), a [damaged chat database](https://github.com/NousResearch/hermes-agent/pull/181791) that can stop the app without saying why, a [Local backup model](https://github.com/NousResearch/hermes-agent/pull/181793) that may never take over, and [lost unsent text](https://github.com/NousResearch/hermes-agent/pull/180405).
+- **Waiting for review:** a [right sidebar](https://github.com/NousResearch/hermes-agent/pull/181263) that closes when you come back to a chat, and [`/new` in a second tab](https://github.com/NousResearch/hermes-agent/pull/179403) that replaces the first chat.
+- **[Hermes watch](https://github.com/AndresCarreonDiaz/hermes-watch),** my own project: it turns merged changes into Playwright tests for the Hermes Desktop app. When one breaks, it looks for the change that did it.
+
 ### jevvium
 
 <a href="https://github.com/AndresCarreonDiaz/jevvium"><img alt="Four iOS simulators explore five acceptance criteria of a shop app at once while the terminal prints the run" src="https://raw.githubusercontent.com/AndresCarreonDiaz/jevvium/main/docs/demo.gif" width="100%"></a>
